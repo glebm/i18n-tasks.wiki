@@ -1,21 +1,13 @@
 These custom tasks for CSV import and export were originally posted by @lacco in https://github.com/glebm/i18n-tasks/pull/95.
 
-
-```yml
-en:
-  header: Hello
-  footer: Goodbye
-de:
-  header: Hallo
-  footer: Tschüss
-```
-
-to
+The CSVs are formatted and expected to be formatted like this:
 
 | key           | en           | de      |
 | ------------- |------------- | -----   |
-| header        | Hello        | Hallo   |
-| footer        | Goodbye      | Tschüss |
+| app.header    | Hello        | Hallo   |
+| app.footer    | Goodbye      | Tschüss |
+
+Add CSV configuration to `config/i18n-tasks.yml`:
 
 ```yml
 # config/i18n-tasks.yml
@@ -32,6 +24,8 @@ csv:
     - tmp/i18n-export/main.csv
     - tmp/i18n-export/faqs.csv
 ```
+
+Put implementation in `lib/i18n_csv_tasks.rb`:
 
 ```ruby
 # lib/i18n_csv_tasks.rb
@@ -91,4 +85,11 @@ module I18nCsvTasks
     end
   end
 end
+```
+
+Usage:
+
+```console
+$ i18n-tasks csv-import
+$ i18n-tasks csv-export
 ```
