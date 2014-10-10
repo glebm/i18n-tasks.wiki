@@ -1,4 +1,4 @@
-Custom tasks for CSV import and export.
+These custom tasks for CSV import and export were originally posted by @lacco in https://github.com/glebm/i18n-tasks/pull/95.
 
 
 ```yml
@@ -92,5 +92,3 @@ module I18nCsvTasks
   end
 end
 ```
-
-Originally posted by @lacco in https://github.com/glebm/i18n-tasks/pull/95
