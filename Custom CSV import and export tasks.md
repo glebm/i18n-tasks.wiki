@@ -27,7 +27,7 @@ to
 csv:
   export:
     - ["faqs.*", "tmp/i18n-export/faqs.csv"]
-    - ["*", "tmp/i18n-export/main.csv"]
+    - "tmp/i18n-export/main.csv"
   import:
     - tmp/i18n-export/main.csv
     - tmp/i18n-export/faqs.csv
