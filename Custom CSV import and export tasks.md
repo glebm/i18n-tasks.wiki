@@ -17,7 +17,7 @@ to
 | header        | Hello        | Hallo   |
 | footer        | Goodbye      | Tschüss |
 
-```yaml.erb
+```yml
 # config/i18n-tasks.yml
 <%
   require './lib/i18n_csv_tasks'
