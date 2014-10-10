@@ -1,11 +1,13 @@
 These custom tasks for CSV import and export were originally posted by @lacco in https://github.com/glebm/i18n-tasks/pull/95.
 
-The CSVs are formatted and expected to be formatted like this:
+### CSV format
 
 | key           | en           | de      |
 | ------------- |------------- | -----   |
 | app.header    | Hello        | Hallo   |
 | app.footer    | Goodbye      | Tschüss |
+
+### Installation
 
 Add CSV configuration to `config/i18n-tasks.yml`:
 
@@ -87,7 +89,7 @@ module I18nCsvTasks
 end
 ```
 
-Usage:
+### Usage
 
 ```console
 $ i18n-tasks csv-import
