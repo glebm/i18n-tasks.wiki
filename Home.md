@@ -4,4 +4,4 @@
 
 ### Other gems
 
-* [[Extract plain string to i18n keys|Extract plain strings to i18n]]
+* [[Extract plain strings to i18n keys]]
