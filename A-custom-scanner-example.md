@@ -1,6 +1,6 @@
 Multiple scanners are available since v0.9.
 
-The example below scans for all instances of `= page_title` in haml and slim files and considers equivalent to `t('.page_title')` calls.
+The example below scans for all instances of `= page_title` in haml and slim files and considers them as  `t('.page_title')` calls.
 
 ```ruby
 # lib/my_custom_scanner.rb
