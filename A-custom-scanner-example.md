@@ -1,0 +1,31 @@
+Multiple scanners are available since v0.9.
+
+The example below scans for all instances of `= page_title` in haml and slim files and considers equivalent to `t('.page_title')` calls.
+
+```ruby
+# lib/my_custom_scanner.rb
+require 'i18n/tasks/scanners/pattern_scanner'
+class MyCustomScanner < I18n::Tasks::Scanners::PatternScanner
+  def scan_file(path)
+    text = read_file(path)
+    text.scan(/^\s*=\s*page_title\b/).map do |_match|
+      location = src_location(path, text, Regexp.last_match.offset(0).first)
+      [absolute_key('.page_title', path, location), location]
+    end
+  end
+end
+```
+
+```yaml
+# config/i18n-tasks.yml.erb
+<%
+  require './lib/my_custom_scanner'
+  I18n::Tasks::Configuration::DEFAULTS[:search][:scanners].tap do |scanners|
+    scanners << ['MyCustomScanner', only: %w(*.haml *.slim)]
+    scanners.uniq!
+  end
+%>
+```
+
+Here we are inheriting from a built-in scanner, but in general this is not required.
+See the files in the [scanners](https://github.com/glebm/i18n-tasks/tree/0.9-dev/lib/i18n/tasks/scanners) module to learn more.
