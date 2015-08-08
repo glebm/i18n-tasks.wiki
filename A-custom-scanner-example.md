@@ -27,5 +27,5 @@ end
 %>
 ```
 
-Here we are inheriting from a built-in scanner, but in general this is not required.
+Here we are inheriting from a built-in regexp scanner, but in general this is not required.
 See the files in the [scanners](https://github.com/glebm/i18n-tasks/tree/0.9-dev/lib/i18n/tasks/scanners) module to learn more.
