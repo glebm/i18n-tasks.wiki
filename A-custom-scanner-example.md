@@ -13,7 +13,8 @@ class MyCustomScanner < I18n::Tasks::Scanners::FileScanner
   def scan_file(path)
     text = read_file(path)
     text.scan(/^\s*=\s*page_title\b/).map do |_match|
-      occurrence = occurrence_from_position(path, text, Regexp.last_match.offset(0).first)
+      occurrence = occurrence_from_position(
+          path, text, Regexp.last_match.offset(0).first)
       [absolute_key('.page_title', path), occurrence]
     end
   end
