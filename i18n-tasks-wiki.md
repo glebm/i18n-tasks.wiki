@@ -12,7 +12,7 @@
 
 ### Other gems
 
-#### Web Interfaces for translation
+#### Web interfaces for translation
 
 * [Lost in translation](https://github.com/prograils/lit) - a mountable Rails engine for editing translations. Handles storing translation in the database and provides version history.
 
