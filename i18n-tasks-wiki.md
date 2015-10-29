@@ -14,7 +14,7 @@
 
 #### Web Interfaces for translation
 
-* [LIT](https://github.com/prograils/lit) - a mountable Rails engine for editing translations. Handles storing translation in the database and provides version history.
+* [Lost in translation](https://github.com/prograils/lit) - a mountable Rails engine for editing translations. Handles storing translation in the database and provides version history.
 
 #### Extract plain strings to i18n keys
 
