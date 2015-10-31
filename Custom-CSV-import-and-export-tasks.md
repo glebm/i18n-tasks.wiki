@@ -13,10 +13,7 @@ Add CSV configuration to `config/i18n-tasks.yml`:
 
 ```yml
 # config/i18n-tasks.yml
-<%
-  require './lib/i18n_csv_tasks'
-  I18n::Tasks::Commands.send :include, I18nCsvTasks
-%>
+<% require './lib/i18n_csv_tasks' %>
   
 csv:
   export:
@@ -87,6 +84,7 @@ module I18nCsvTasks
     end
   end
 end
+I18n::Tasks::Commands.send :include, I18nCsvTasks
 ```
 
 ### Usage
