@@ -4,7 +4,7 @@
 
 ### Custom scanners
 
-* [[A custom scanner example `<%= page_title %>`| A custom scanner example]]
+* [[A custom scanner example `<%= 1 %>`| A custom scanner example]]
 
 ### Custom reports
 
