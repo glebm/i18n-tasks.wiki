@@ -19,17 +19,13 @@ class MyCustomScanner < I18n::Tasks::Scanners::FileScanner
     end
   end
 end
+
+I18n::Tasks.add_scanner 'MyCustomScanner', only: %w(*.haml *.slim)
 ```
 
 ```yaml
 # config/i18n-tasks.yml.erb
-<%
-  require './lib/my_custom_scanner'
-  I18n::Tasks::Configuration::DEFAULTS[:search][:scanners].tap do |scanners|
-    scanners << ['MyCustomScanner', only: %w(*.haml *.slim)]
-    scanners.uniq!
-  end
-%>
+<% require './lib/my_custom_scanner' %>
 ```
 
 Here we are inheriting from a built-in file scanner, but in general this is not required.
