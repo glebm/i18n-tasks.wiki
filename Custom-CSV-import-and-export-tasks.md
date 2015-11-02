@@ -84,7 +84,7 @@ module I18nCsvTasks
     end
   end
 end
-I18n::Tasks::Commands.send :include, I18nCsvTasks
+I18n::Tasks.add_commands I18nCsvTasks
 ```
 
 ### Usage
