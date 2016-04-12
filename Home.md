@@ -21,3 +21,4 @@
 * [Slimkeyfy](https://github.com/phrase/slimkeyfy) extracts plain strings from Slim views and Rails Controllers.
 * [haml-i18n-extractor](https://github.com/shaiguitar/haml-i18n-extractor) automates string extraction from HAML.
 * [i15r](https://github.com/balinterdi/i15r) for ERB and Haml.
+* [i18n-html_extractor](https://github.com/ProGM/i18n-html_extractor) another extractor for ERB with an interactive mode.
