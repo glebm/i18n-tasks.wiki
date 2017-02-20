@@ -7,6 +7,9 @@ These custom tasks for CSV import and export were originally posted by @lacco in
 The first column contains the key.
 The second column contains the value in the base locale.
 The subsequent columns contain the values in the other locales (one column per locale).
+The first row of the CSV is the header.
+
+Example:
 
 | key           | en           | de      |
 | ------------- |------------- | -----   |
