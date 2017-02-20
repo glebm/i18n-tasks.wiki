@@ -28,7 +28,8 @@ Put implementation in `lib/i18n_csv_tasks.rb`:
 
 ```ruby
 # lib/i18n_csv_tasks.rb
-require "csv"
+require 'i18n/tasks/commands'
+require 'csv'
  
 module I18nCsvTasks
   include ::I18n::Tasks::Command::Collection
