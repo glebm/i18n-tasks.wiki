@@ -1,5 +1,7 @@
 These custom tasks for CSV import and export were originally posted by @lacco in https://github.com/glebm/i18n-tasks/pull/95.
 
+*The code below is also available as a gem: https://github.com/halostatue/i18n-tasks-csv.*
+
 ### CSV format
 
 | key           | en           | de      |
