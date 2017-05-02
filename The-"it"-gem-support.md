@@ -1,25 +1,23 @@
-While there is no plugin for the [`it` gem](https://github.com/iGEL/it) yet, its support can be added easily with a monkey-patch like the one below:
+While there is no plugin for the [`it` gem](https://github.com/iGEL/it) yet, you can support it like this for now:
 
 ```ruby
-# lib/i18n/tasks/it.rb
-module I18n::Tasks::Scanners
-  PatternScanner.prepend Module.new do
-    protected
-    def translate_call_re
-      Regexp.union(super, /(?<=^|[^\w'\-.]|[^\w'\-]It\.|It\.)it/)
-    end
-  end
-  
-  RubyAstScanner.class_eval do
-    RECEIVER_MESSAGES = remove_const(:RECEIVER_MESSAGES) +
-      [nil, AST::Node.new(:const, [nil, :It])].product(%i[it])
-  end
-end
+# lib/i18n_tasks_it.rb
+# The "it" gem support for i18n-tasks
+I18n::Tasks.add_scanner(
+  '::I18n::Tasks::Scanners::RubyAstScanner',
+  receiver_messages: [nil, AST::Node.new(:const, [nil, :It])].product(%i[it]),
+  only: %w[*.rb]
+)
+I18n::Tasks.add_scanner(
+  '::I18n::Tasks::Scanners::PatternWithScopeScanner',
+  translate_call: /(?<=^|[^\w'\-.]|[^\w'\-]It\.|It\.)it/,
+  exclude: %w[*.rb]
+)
 ```
 
 ```yaml
 # config/i18n-tasks.yml.erb
-<% require './lib/my_custom_scanner' %>
+<% require './lib/i18n_tasks_it' %>
 ```
 
-This monkey-patch requires i18n-tasks v0.9.14+.
+This requires i18n-tasks v0.9.15+.
