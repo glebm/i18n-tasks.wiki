@@ -1,6 +1,7 @@
 ### Plugins
 
 * [i18n-tasks-angular](https://github.com/hightower/i18n-tasks-angular) for angular-translate(-once).
+* [["it" gem support]]
 
 ### Custom tasks
 
