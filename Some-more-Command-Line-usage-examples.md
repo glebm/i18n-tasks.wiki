@@ -20,8 +20,13 @@ en:
 Move all elements from tree `articles.filters.*` to `articles.filter_data.*`
 
 ```bash
-i18n-tasks data -f yaml | i18n-tasks tree-filter articles.filters.* | i18n-tasks tree-rename-key *.filters filter_data | i18n-tasks data-merge
-i18n-tasks data -f yaml | i18n-tasks tree-filter articles.filters.* | i18n-tasks data-remove
+i18n-tasks mv articles.filters articles.filter_data
+```
+
+Decomposed:
+
+```bash
+i18n-tasks data -f yaml | i18n-tasks tree-mv -a articles.filters articles.filter_data | i18n-tasks data-merge
 ```
 
 Input:
