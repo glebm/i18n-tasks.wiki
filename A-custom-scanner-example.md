@@ -31,4 +31,4 @@ I18n::Tasks.add_scanner 'MyCustomScanner', only: %w(*.haml *.slim)
 Here we are inheriting from a built-in file scanner, but in general this is not required.
 See the files in the [scanners](https://github.com/glebm/i18n-tasks/tree/master/lib/i18n/tasks/scanners) module to learn more.
 
-**NB:** The example above is for illustration purposes only. The same can be much more easily achieved with the built-in `PatternMapper` (see [the initializer](https://github.com/glebm/i18n-tasks/blob/master/templates/config/i18n-tasks.yml#L114-L121)).
+**NB:** The example above is for illustration purposes only. The same can be much more easily achieved with the built-in `PatternMapper` (see [the initializer](https://github.com/glebm/i18n-tasks/blob/master/templates/config/i18n-tasks.yml#L122-L133)).
