@@ -89,7 +89,8 @@ module I18nCsvTasks
           translations << [[locale, key].join("."), row[locale]]
         end
       end
- 
+
+      # translations.map! { |t| [t.first, (t.last&.=~ /^(?=.*\.)[a-z0-9_\.]+$/) ? t.last.to_sym : t.last] }
       i18n.data.merge! I18n::Tasks::Data::Tree::Siblings.from_flat_pairs(translations)
     end
   end
