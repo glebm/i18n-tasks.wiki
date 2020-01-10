@@ -90,6 +90,8 @@ module I18nCsvTasks
         end
       end
 
+      # # Uncomment this in order to attempt to recognise entries that are likely symbols pointing to
+      # # other translations, intended to be rendered in your .yml with a preceding colon:
       # translations.map! { |t| [t.first, (t.last&.=~ /^(?=.*\.)[a-z0-9_\.]+$/) ? t.last.to_sym : t.last] }
       i18n.data.merge! I18n::Tasks::Data::Tree::Siblings.from_flat_pairs(translations)
     end
