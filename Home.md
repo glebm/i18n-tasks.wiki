@@ -23,6 +23,7 @@
 
 #### Extract plain strings to i18n keys
 
+* [extract_i18n](https://github.com/pludoni/extract_i18n) is a CLI to automatically extract bare text strings into Rails I18n interactively. Support Ruby, ERB, Slim, and Vue.
 * [Slimkeyfy](https://github.com/phrase/slimkeyfy) extracts plain strings from Slim views and Rails Controllers.
 * [haml-i18n-extractor](https://github.com/shaiguitar/haml-i18n-extractor) automates string extraction from HAML.
 * [i15r](https://github.com/balinterdi/i15r) for ERB and Haml.
