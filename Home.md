@@ -10,6 +10,7 @@
 ### Custom scanners
 
 * [[A custom scanner example| A custom scanner example]]
+* [Vue I18n scanner](https://gist.github.com/zealot128/e6ec1767a40a6c3d85d7f171f4d88293)
 
 ### Custom reports
 
