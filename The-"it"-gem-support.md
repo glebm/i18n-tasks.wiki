@@ -18,6 +18,7 @@ I18n::Tasks.add_scanner(
   translate_call: /(?<=^|[^\w'\-.]|[^\w'\-]It\.|It\.)it/,
   exclude: %w[*.erb *.rb]
 )
+I18n::Tasks::Interpolations.variable_regex = /%{[^}:]+[}:]/
 ```
 
 ```yaml
