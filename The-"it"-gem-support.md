@@ -9,9 +9,14 @@ I18n::Tasks.add_scanner(
   only: %w[*.rb]
 )
 I18n::Tasks.add_scanner(
+  '::I18n::Tasks::Scanners::ErbAstScanner',
+  receiver_messages: [nil, AST::Node.new(:const, [nil, :It])].product(%i[it]),
+  only: %w[*.erb]
+)
+I18n::Tasks.add_scanner(
   '::I18n::Tasks::Scanners::PatternWithScopeScanner',
   translate_call: /(?<=^|[^\w'\-.]|[^\w'\-]It\.|It\.)it/,
-  exclude: %w[*.rb]
+  exclude: %w[*.erb *.rb]
 )
 ```
 
@@ -20,4 +25,4 @@ I18n::Tasks.add_scanner(
 <% require './lib/i18n_tasks_it' %>
 ```
 
-This requires i18n-tasks v0.9.15+.
+This requires i18n-tasks v1.0.0+.
