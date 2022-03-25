@@ -26,4 +26,4 @@ I18n::Tasks::Interpolations.variable_regex = /%{[^}:]+[}:]/
 <% require './lib/i18n_tasks_it' %>
 ```
 
-This requires i18n-tasks v1.0.0+.
+This requires i18n-tasks v1.0.4+.
