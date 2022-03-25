@@ -18,7 +18,7 @@ I18n::Tasks.add_scanner(
   translate_call: /(?<=^|[^\w'\-.]|[^\w'\-]It\.|It\.)it/,
   exclude: %w[*.erb *.rb]
 )
-I18n::Tasks::Interpolations.variable_regex = /%{[^}:]+[}:]/
+I18n::Tasks::Interpolations.variable_regex = /%{[^}:]+[}:]/.freeze
 ```
 
 ```yaml
@@ -26,4 +26,4 @@ I18n::Tasks::Interpolations.variable_regex = /%{[^}:]+[}:]/
 <% require './lib/i18n_tasks_it' %>
 ```
 
-This requires i18n-tasks v1.0.4+.
+This requires i18n-tasks v1.0.0+.
