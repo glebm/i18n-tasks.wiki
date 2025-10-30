@@ -18,10 +18,10 @@ Example:
 
 ### Installation
 
-Add CSV configuration to `config/i18n_tasks.yml`:
+Add CSV configuration to `config/i18n-tasks.yml`:
 
 ```yml
-# config/i18n_tasks.yml
+# config/i18n-tasks.yml
 <% require './lib/i18n_csv_tasks' %>
   
 csv:
